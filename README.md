@@ -10,6 +10,7 @@ Write a C program to read 3 characters one by one and print the characters in a 
 4.	End the program.
 
 ## PROGRAM:
+<img width="696" height="347" alt="Screenshot 2026-12-19 110054" src="https://github.com/user-attachments/assets/0d5c9bd4-730d-4a17-882d-f579a2b5d1ba" />
 
 ## OUTPUT:
 
@@ -17,6 +18,7 @@ Write a C program to read 3 characters one by one and print the characters in a 
 
 
 
+<img width="718" height="167" alt="Screenshot 2026-12-19 110124" src="https://github.com/user-attachments/assets/041275d9-028e-4a16-8ace-08b3173506ce" />
 
 
 
@@ -46,6 +48,7 @@ Write a C program to read A values and check whether A is positive number or not
 6.End the program.
 
 # PROGRAM:
+<img width="703" height="483" alt="Screenshot 2026-12-19 110526" src="https://github.com/user-attachments/assets/3eec2b32-da99-4c06-9245-b3cc1c5b7754" />
 
 # OUTPUT:
 
@@ -53,6 +56,7 @@ Write a C program to read A values and check whether A is positive number or not
 
 
 
+<img width="725" height="131" alt="Screenshot 2026-12-19 110538" src="https://github.com/user-attachments/assets/8a5607a0-5dc3-41c6-817e-43e0bb2daa76" />
 
 
 
@@ -81,11 +85,15 @@ Write a program to find minimum between two fraction numbers using conditional o
 
 ## PROGRAM:
 
+<img width="718" height="422" alt="Screenshot 2026-12-19 110934" src="https://github.com/user-attachments/assets/01c1af65-e002-4b1f-b947-d3479a7d9bf3" />
+
 ## OUTPUT:
 
 
 
 
+
+<img width="730" height="142" alt="Screenshot 2026-12-19 110943" src="https://github.com/user-attachments/assets/6be2c130-a8a9-4a3b-921a-5ecab21ae900" />
 
 
 
@@ -111,6 +119,7 @@ Write a C program to check whether the input value is equal to 1 using simple if
 6.	End the program.
 
 ## PROGRAM:
+<img width="720" height="507" alt="Screenshot 2026-12-19 111441" src="https://github.com/user-attachments/assets/01ab4ae9-12ca-4152-a5e2-d31033bbdb55" />
 
 ## OUTPUT:
 
@@ -118,6 +127,7 @@ Write a C program to check whether the input value is equal to 1 using simple if
 
 
 
+<img width="726" height="125" alt="Screenshot 2026-12-19 111456" src="https://github.com/user-attachments/assets/c804d51e-cf38-40be-a89c-29a27afc892b" />
 
 
 
@@ -147,8 +157,10 @@ c.	Else if percentage >= 36: Print “Division = Pass”
 9.	Else: Print “Division = Fail”
 10.	End
 ## PROGRAM:
+<img width="890" height="846" alt="Screenshot 2026-12-19 112206" src="https://github.com/user-attachments/assets/26ccf241-acf7-4c9e-87b0-b58eb7a80d01" />
 
 ## OUTPUT:
+<img width="700" height="122" alt="Screenshot 2026-12-19 112234" src="https://github.com/user-attachments/assets/80970851-1c6c-4332-b54e-1fd9e1cff7a2" />
 
 ## RESULT:
 The program successfully takes three subject marks, calculates the total and percentage, and correctly determines the division based on predefined grading logic.
